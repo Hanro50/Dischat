@@ -4,7 +4,7 @@
     {
       "id": "version",
       "type": "pickString",
-      "options": ["1_21_1", "26_1"],
+      "options": ["1_21_1", "26_1", "26_4"],
       "description": "Select Minecraft version"
     }
   ],
